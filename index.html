@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kenangan Dirga</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: radial-gradient(circle at top left, #0ff2, #000),
+                  radial-gradient(circle at bottom right, #f0f2, #000);
+      background-size: 200% 200%;
+      animation: bg-animate 10s infinite alternate;
+      color: #fff;
+    }
+    @keyframes bg-animate {
+      from { background-position: top left, bottom right; }
+      to { background-position: bottom right, top left; }
+    }
+    .container {
+      text-align: center;
+      max-width: 1000px;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #fff;
+      text-shadow: 0 0 5px #0ff,
+                   0 0 10px #0ff,
+                   0 0 20px #0ff,
+                   0 0 40px #0ff;
+      animation: neon-text 1.5s infinite alternate;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+    .photo {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid currentColor;
+      box-shadow: 0 0 12px currentColor, 0 0 24px currentColor, 0 0 48px currentColor;
+      animation: neon-glow 2s infinite alternate;
+    }
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .caption {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      right: 10px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: currentColor;
+      text-shadow: 0 0 5px currentColor,
+                   0 0 10px currentColor,
+                   0 0 20px currentColor,
+                   0 0 40px currentColor;
+      animation: neon-text 1.5s infinite alternate;
+    }
+    .cyan   { color: #0ff; }
+    .pink   { color: #f0f; }
+    .green  { color: #0f0; }
+    .purple { color: #a0f; }
+    .orange { color: #ff9900; }
+    @keyframes neon-glow {
+      from { box-shadow: 0 0 8px currentColor, 0 0 16px currentColor, 0 0 32px currentColor; }
+      to   { box-shadow: 0 0 16px currentColor, 0 0 32px currentColor, 0 0 64px currentColor; }
+    }
+    @keyframes neon-text {
+      from { text-shadow: 0 0 5px currentColor, 0 0 10px currentColor, 0 0 20px currentColor; }
+      to   { text-shadow: 0 0 10px currentColor, 0 0 20px currentColor, 0 0 40px currentColor, 0 0 80px currentColor; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Kenangan Dirga</h1>
+    <div class="Game">
+      <figure class="photo cyan">
+        <img src="https://files.catbox.moe/sdwnlv.jpg" alt="Game">
+        <figcaption class="caption">Game</figcaption>
+      </figure>
+      <figure class="About me">
+        <img src="https://files.catbox.moe/zjg4pz.jpg" alt="About me">
+        <figcaption class="caption">About me</figcaption>
+      </figure>
+      <figure class="My Friend">
+        <img src="https://files.catbox.moe/5qcts0.jpg" alt="My Friend">
+        <figcaption class="caption">My Friend</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Musik background tersembunyi -->
+  <audio autoplay loop hidden>
+    <source src="https://files.catbox.moe/rm7kaw.mp3" type="audio/mpeg">
+    Browser Anda tidak mendukung audio.
+  </audio>
+</body>
+</html>
